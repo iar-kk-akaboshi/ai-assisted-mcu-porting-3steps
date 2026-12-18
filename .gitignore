@@ -1,0 +1,14 @@
+**/Debug/
+**/Release/
+*.dep
+*.ewt
+*.ewd
+*.pbi
+*.r51
+*.xcl
+*.d51
+*.map
+*.o
+*.obj
+*.log
+.ninja_*

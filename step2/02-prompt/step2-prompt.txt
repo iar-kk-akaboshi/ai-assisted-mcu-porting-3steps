@@ -1,0 +1,13 @@
+<!--
+Copyright (c) 2026 Hiroki Akaboshi <hiroki.akaboshi@qt.io>
+SPDX-License-Identifier: MIT
+
+Licensed under the MIT License.
+See ../../step1/01-source/LICENSE for the full license text.
+
+This software is provided "AS IS", without warranty of any kind.
+-->
+
+../01-base-project (not included; provide the original PSC1M3 base project) にあるEWARMプロジェクトがあります。これは、Infineon PSC1M3FBLGQ0ATを搭載した評価ボードKIT-PSC1M3-EVK向けのプロジェクトです。
+この8051のマイコンからの移植先のプロジェクトとなります。
+まず、このプロジェクトに含まれるPDL（Peripheral Driver Library）を調査して関数のリストアップを行ってください。
